@@ -1,6 +1,6 @@
-# uqmakelite
+# Mini build tool
 
-A small build tool in C, similar to `make`: it compares file times and runs only the commands that are needed.
+A small build tool in C, similar to `make`: it compares file times and runs only the commands that are needed. The program is called `uqmakelite`.
 
 **Contents**
 
@@ -88,4 +88,4 @@ The `@ai` tags in the code describe how AI was used in the original coursework. 
 
 If you take this course, do your own work: copying from here is academic misconduct.
 
-Related projects: [uqsynonym](https://github.com/japatan/uqsynonym) and [uqllm](https://github.com/japatan/uqllm).
+Related projects: [synonym-finder](https://github.com/japatan/synonym-finder) and [llm-chat-server](https://github.com/japatan/llm-chat-server).

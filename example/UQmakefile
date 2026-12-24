@@ -1,0 +1,16 @@
+# Example project. Run from this directory:
+#   ../uqmakelite            build the program
+#   ../uqmakelite --test     only show the commands
+#   ../uqmakelite count      run a pipeline of commands
+
+WARNINGS = -Wall -Wextra
+COMPILEFLAGS = -std=gnu99 $WARNINGS
+OBJECTS = main.o greeting.o
+
+greet : $OBJECTS
+main.o : main.c greeting.h
+greeting.o : greeting.c greeting.h
+
+run ~ ./greet world
+count ~ cat main.c greeting.c greeting.h => wc -l
+clean ~ rm -f greet $OBJECTS

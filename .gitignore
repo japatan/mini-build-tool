@@ -1,0 +1,14 @@
+# Build and coverage files
+/uqmakelite
+/example/greet
+*.o
+*.d
+*.gcov
+*.gcda
+*.gcno
+
+# Editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
